@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<title>ASU LDNS Web Design — Case Study | Chabelly Céspedes</title>
+<meta name="description" content="How I designed and built a web presence for Arizona State University’s Leadership, Diplomacy and National Security Lab.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+	<link rel="icon" type="image/png" href="visuals/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<script>
+/* Theme: dark by default; a saved choice wins. Applied before first paint (prevents a flash) */
+(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t='dark'}document.documentElement.setAttribute('data-bs-theme',t)}catch(e){document.documentElement.setAttribute('data-bs-theme','dark')}})();
+</script>
+<meta name="color-scheme" content="dark light">
+<link href="css/styles.css" rel="stylesheet">
+<!-- Hotjar Tracking Code for https://chabelly.github.io/ -->
+<script>
+    (function (h, o, t, j, a, r) {
+        h.hj = h.hj || function () {
+            (h.hj.q = h.hj.q || []).push(arguments)
+        };
+        h._hjSettings = {
+            hjid: 3531110,
+            hjsv: 6
+        };
+        a = o.getElementsByTagName('head')[0];
+        r = o.createElement('script');
+        r.async = 1;
+        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZHY6D09S0"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-NZHY6D09S0');
+
+</script>
+<!-- Google tag (gtag.js) -->
+</head>
+<body class="cs">
+<header class="site-nav">
+  <div class="container wrap d-flex justify-content-between align-items-center"><a class="brand" href="index.html"><img src="visuals/favicon.png" style="width: 35px;" alt="Chabelly Cespedes Logo"><span>Chabelly Céspedes<em>Designer &amp; Developer</em></span></a>
+    <nav class="menu" id="nav" aria-label="Main">
+      <ul>
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="index.html#projects">Projects</a></li>
+        <li><a class="nav-link" href="visuals/hi_its_chabelly_cespedes_resume.pdf" target="_blank">Resume (PDF)</a></li>
+        <li class="menu-cta"><a class="btn-pill" href="mailto:chabellycespedes@gmail.com?subject=Project%20inquiry%20for%20Chabelly%20C%C3%A9spedes">Contact</a></li>
+      </ul>
+      <div class="menu-foot"><span class="eyebrow">Open to new projects</span>
+        <div><a href="mailto:chabellycespedes@gmail.com?subject=Project%20inquiry%20for%20Chabelly%20C%C3%A9spedes">Let's Talk!</a><a href="https://www.linkedin.com/in/chabelly-cespedes-4a95679b/" target="_blank">LinkedIn</a><a href="https://www.behance.net/ChabellyCespedes?locale=en_US" target="_blank">Behance</a></div>
+      </div>
+    </nav>
+    <div class="nav-tools">
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="burger-label">Menu</span><span class="burger-icon"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+<nav class="jump" aria-label="Jump to section">
+  <ul>
+    <li><a href="#brand">Brand system</a></li>
+    <li><a href="#mockups">Mockups</a></li>
+    <li><a href="#results">Results</a></li>
+  </ul>
+</nav>
+<main>
+  <section class="cs-hero">
+    <div class="container wrap"> <a class="crumb" href="index.html#projects">← All projects</a>
+      <div class="mt-4"><span class="eyebrow">Case study</span>
+        <h1 class="display">ASU Leadership, Diplomacy and National Security Lab: A clear, credible web presence</h1>
+      </div>
+      <div class="meta">
+        <div><small>Client</small>ASU, LDNS</div>
+        <div><small>Role</small>Web designer: brand, UX/UI, front-end</div>
+        <div><small>Timeline</small>3 months</div>
+        <div><small>Tools</small>Figma, HTML/CSS/JS, Drupal</div>
+      </div>
+      <!-- static her <div class="mt-5">
+        <figure class="m-0 ">
+          <div class="slot" style="--ar:16/9" data-spec="Homepage"><img src="visuals/asu/hero-asu.jpg" alt="ASU LDNS website shown on desktop and mobile" loading="lazy"></div>
+        </figure>
+      </div>-->
+		 <!-- Video Hero -->
+      <section class="mt-5 py-5" style="background: rgb(140 29 64); border-radius: 30px;">
+        <div class="container-xl px-4">
+          <video
+      class="w-100 rounded-4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      style="object-fit: cover;"
+      aria-label="PointCentral website rebrand walkthrough">
+            <source src="video/v2_ASU_hero_video-compressed.mp4" type="video/mp4">
+          </video>
+        </div>
+      </section>
+      <!-- Video Hero --> 
+    </div>
+  </section>
+  <section class="sec">
+    <div class="container wrap">
+      <div class="row g-4">
+        <div class="col-lg-5 reveal"><span class="eyebrow">Overview</span>
+          <h2>A lab with a mission, and a website to match</h2>
+        </div>
+        <div class="col-lg-7 reveal">
+          <p class="lead">I translated ASU’s existing brand guidelines into a cohesive, professional website experience for the Leadership, Diplomacy and National Security Lab (LDNS), ensuring the digital presence aligned with the university’s established visual identity while clearly communicating the lab’s mission and work.<!-- TODO: add the real goal, audience, and what you delivered. --></p>
+        </div>
+      </div>
+      <div class="reveal mt-5">
+        <h4 class="mb-3">The process</h4>
+        <ul class="steps">
+          <li><a href="#brand"><b>01</b><span>Brand system</span></a></li>
+          <li><a href="#mockups"><b>02</b><span>Mockups</span></a></li>
+          <li><a href="#results"><b>03</b><span>Results</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="brand">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">01 · Brand system</span>
+        <h2>Identity and design system</h2>
+        <p class="lead">ASU already has a well-established brand guideline system. The goal was to leverage the existing tools and visual standards to create a website for LDNS that feels cohesive with the university’s overall brand identity while meeting the department’s unique needs.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3">
+          <div class="col-md-5">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:1/1" data-spec="Logo"><img src="visuals/asu/asu-logo.jpg" alt="New logo" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-md-7">
+            <div class="row g-3 mb-3">
+              <div class="col-6 col-md-3">
+                <div class="swatch" style="background:#8C1D40;color:#fff">ASU Maroon</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="swatch" style="background:#FFC627;color:#111">ASU Gold</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="swatch" style="background:#000000;color:#fff">ASU Rich Black</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="swatch" style="background:#ffffff;color:#111">ASU White</div>
+              </div>
+            </div>
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:16/9" data-spec="Design system"><img src="visuals/asu/ui-kit-asu.jpg" alt="Component library: buttons, cards, forms" loading="lazy"></div>
+              <!--<figcaption class="cap">Components: buttons, cards, forms, nav</figcaption>-->
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="mockups">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">02 · Mockups</span>
+        <h2>High-fidelity design</h2>
+        <p class="lead">I brought in color, imagery, and real content, designing each key page for desktop and mobile.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3 align-items-start">
+          <div class="col-lg-8">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:16/10" data-spec="Homepage"><img src="visuals/asu/interial-page-0-asu.jpg" alt="High-fidelity desktop mockup of the homepage" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-2">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:9/19" data-spec="Mobile"><img src="visuals/asu/mobile-podcast-asu.jpg" alt="Mobile mockup 1" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-2">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:9/19" data-spec="Mobile"><img src="visuals/asu/mobile-event-asu.jpg" alt="Mobile mockup 2" loading="lazy"></div>
+            </figure>
+          </div>
+        </div>
+        <div class="row g-3 mt-1">
+          <div class="col-md-6">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:4/3" data-spec="Interial page"><img src="visuals/asu/interial-page-1-asu.jpg" alt="Interial page" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-md-6">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:4/3" data-spec="Interial page"><img src="visuals/asu/interial-page-2-asu.jpg" alt="Interial page" loading="lazy"></div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="results">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">03 · Results</span>
+        <h2>Before and after</h2>
+        <p class="lead">Drag the slider to compare the old and new homepage.<!-- TODO: add real results. --></p>
+      </div>
+      <div class="reveal">
+        <div class="ba slot mb-3" style="--ar:16/9" data-spec="Homepage"><img class="after" src="visuals/asu/new-asu.jpg" alt="New homepage"><img class="before" src="visuals/asu/old-asu.jpg" alt="Old homepage"><span class="ba-lbl" style="left:12px">Before</span><span class="ba-lbl" style="right:12px">After</span><span class="ba-line"></span>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cta">
+    <div class="container wrap reveal"><span class="eyebrow">Work with me</span>
+      <h2 class="display">Have a project that needs<br>
+        a fresh start?</h2>
+      <a class="btn-pill" href="mailto:chabellycespedes@gmail.com?subject=Project%20inquiry%20for%20Chabelly%20C%C3%A9spedes">Let’s talk</a></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="container wrap d-flex justify-content-between align-items-center"> <span>© Chabelly Cespedes. All Rights Reserved.</span> <span><strong>Follow me:</strong><a href="https://www.linkedin.com/in/chabelly-cespedes-4a95679b/" target="_blank">LinkedIn</a><a href="https://www.behance.net/ChabellyCespedes?locale=en_US" target="_blank">Behance</a><a class="to-top" href="#" aria-label="Back to top">↑</a></span></div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script><script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<title>Alarm.com Website Redesign — Case Study | Chabelly Céspedes</title>
+<meta name="description" content="How I led the Alarm.com website rebrand: a 23+ component Figma design system and a cohesive experience across 200+ pages.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="visuals/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<script>
+/* Theme: dark by default; a saved choice wins. Applied before first paint (prevents a flash) */
+(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t='dark'}document.documentElement.setAttribute('data-bs-theme',t)}catch(e){document.documentElement.setAttribute('data-bs-theme','dark')}})();
+</script>
+<meta name="color-scheme" content="dark light">
+<link href="css/styles.css" rel="stylesheet">
+<!-- Hotjar Tracking Code for https://chabelly.github.io/ -->
+<script>
+    (function (h, o, t, j, a, r) {
+        h.hj = h.hj || function () {
+            (h.hj.q = h.hj.q || []).push(arguments)
+        };
+        h._hjSettings = {
+            hjid: 3531110,
+            hjsv: 6
+        };
+        a = o.getElementsByTagName('head')[0];
+        r = o.createElement('script');
+        r.async = 1;
+        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window, document, 'https://static.hotjar.com/c/hotjar-', '.js?sv=');
+
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NZHY6D09S0"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-NZHY6D09S0');
+
+</script>
+<!-- Google tag (gtag.js) -->
+</head>
+<body class="cs">
+<header class="site-nav">
+  <div class="container wrap d-flex justify-content-between align-items-center"> <a class="brand" href="index.html"><img src="visuals/favicon.png" style="width: 35px;" alt="Chabelly Cespedes Logo"><span>Chabelly Céspedes<em>Designer &amp; Developer</em></span></a>
+    <nav class="menu" id="nav" aria-label="Main">
+      <ul>
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="index.html#projects">Projects</a></li>
+        <li><a class="nav-link" href="visuals/hi_its_chabelly_cespedes_resume.pdf" target="_blank">Resume (PDF)</a></li>
+        <li class="menu-cta"><a class="btn-pill" href="mailto:chabellycespedes@gmail.com?subject=Project%20inquiry%20for%20Chabelly%20C%C3%A9spedes">Contact</a></li>
+      </ul>
+      <div class="menu-foot"><span class="eyebrow">Open to new projects</span>
+        <div><a href="mailto:chabellycespedes@gmail.com?subject=Project%20inquiry%20for%20Chabelly%20C%C3%A9spedes">Let's Talk!</a><a href="https://www.linkedin.com/in/chabelly-cespedes-4a95679b/" target="_blank">LinkedIn</a><a href="https://www.behance.net/ChabellyCespedes?locale=en_US" target="_blank">Behance</a></div>
+      </div>
+    </nav>
+    <div class="nav-tools">
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"/>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+      </svg>
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+      </svg>
+      </button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="burger-label">Menu</span><span class="burger-icon"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+<nav class="jump" aria-label="Jump to section">
+  <ul>
+    <li><a href="#discover">Discover</a></li>
+    <li><a href="#ia">Structure</a></li>
+    <li><a href="#wireframes">Wireframes</a></li>
+    <li><a href="#brand">Brand system</a></li>
+    <li><a href="#mockups">Mockups</a></li>
+    <li><a href="#prototype">Live Website</a></li>
+    <li><a href="#ada">Accessibility</a></li>
+    <li><a href="#build">Build</a></li>
+    <li><a href="#results">Results</a></li>
+  </ul>
+</nav>
+<main>
+  <section class="cs-hero">
+    <div class="container wrap"> <a class="crumb" href="index.html#projects">← All projects</a>
+      <div class="mt-4"><span class="eyebrow">Case study</span>
+        <h1 class="display">Alarm.com: Rebuilding a 200+ page website on one design system</h1>
+      </div>
+      <div class="meta">
+        <div><small>Client</small>Alarm.com</div>
+        <div><small>Role</small>Brand, UI/UX, Front-end, Designer</div>
+        <div><small>Timeline</small>12 months <i>(Alarm's web rebrand)</i></div>
+        <div><small>Tools</small>Figma, HTML/CSS/JS, Craft CMS</div>
+      </div>
+      <!-- static hero -->
+      <div class="mt-5">
+        <figure class="m-0 ">
+          <div class="slot" style="--ar:16/9" data-spec="Homepage"><img src="visuals/adc/hero-adc.jpg" alt="Redesigned Alarm.com homepage" loading="lazy"></div>
+        </figure>
+      </div>
+      
+      <!-- Video Hero --
+      <section class="mt-5 py-5" style="background: rgb(218 48 0); border-radius: 30px;">
+        <div class="container-xl px-4">
+          <video
+      class="w-100 rounded-4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      style="object-fit: cover;"
+      aria-label="Alarm.com website rebrand walkthrough">
+            <source src="https://chabelly.github.io/assets/Building36-web-video.mp4" type="video/mp4">
+          </video>
+        </div>
+      </section>
+      <!-- Video Hero --> 
+    </div>
+  </section>
+  <section class="sec">
+    <div class="container wrap">
+      <div class="row g-4">
+        <div class="col-lg-5 reveal"><span class="eyebrow">Overview</span>
+          <h2>A complex website. One cohesive experience.</h2>
+        </div>
+        <div class="col-lg-7 reveal">
+          <p class="lead">As Lead Web Designer, I led Alarm.com’s large-scale website rebrand from research and strategy through design execution. Before development began, I built a scalable Figma design system of 23+ reusable components to give the entire site a consistent foundation. <br>
+            <br>
+            With the system in place, I designed each page: defining content hierarchy, flexible layouts, and component variations, including five levels of hero sections and a range of card patterns. The result is a cohesive experience across 200+ pages.</p>
+        </div>
+      </div>
+      <div class="reveal mt-5">
+        <h4 class="mb-3">The process</h4>
+        <ul class="steps">
+          <li><a href="#discover"><b>01</b><span>Discover</span></a></li>
+          <li><a href="#ia"><b>02</b><span>Structure</span></a></li>
+          <li><a href="#wireframes"><b>03</b><span>Wireframes</span></a></li>
+          <li><a href="#brand"><b>04</b><span>Brand system</span></a></li>
+          <li><a href="#mockups"><b>05</b><span>Mockups</span></a></li>
+          <li><a href="#prototype"><b>06</b><span>Live website</span></a></li>
+          <li><a href="#ada"><b>07</b><span>Accessibility</span></a></li>
+          <li><a href="#build"><b>08</b><span>Build</span></a></li>
+          <li><a href="#results"><b>09</b><span>Results</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="discover">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">01 · Discover</span>
+        <h2>Understanding the brand, the business, and the people behind it.</h2>
+        <p class="lead">I audited the existing experience, identified opportunities, and set a creative direction to move the brand forward.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3">
+          <div class="col-lg-8">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:16/9" data-spec="The previous homepage"><img src="visuals/adc/old-homepage-adc.jpg" alt="Screenshot of the old website" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-lg-4">
+            <div class="d-grid gap-3 h-100">
+              <div class="panel">
+                <h4>What wasn’t working</h4>
+                <p>The messaging was unclear, UI, photography, and typography were inconsistent, solutions were missing from the main navigation, and visitors had no clear next step.</p>
+              </div>
+              <div class="panel">
+                <h4>Who we heard from</h4>
+                <p>Marketing, sales, HR, support, and other teams, to understand their needs and pain points.</p>
+              </div>
+              <div class="panel">
+                <h4>What we set out to do</h4>
+                <p>Make the website easier to understand, simplify the experience, and turn more visitors into demo and contact requests.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="ia">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">02 · Structure</span>
+        <h2>Big website. Better organization.</h2>
+        <p class="lead">I built a scalable sitemap and information architecture to organize 200+ pages across business and residential audiences, bringing solutions, products, and resources into one clearer, more intuitive structure.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3">
+          <div class="col-lg-8">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:16/9" data-spec="Sitemap"><img src="visuals/adc/sidemap-adc.jpg" alt="Sitemap of the new website" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-lg-4">
+            <div class="panel">
+              <h4>Before and after</h4>
+              <p>The top-level navigation is now organized into seven clear items, including Solutions, Partners, Support, and much more.<!-- TODO: add the old top-level item count for a true before/after. --></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="wireframes">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">03 · Wireframes</span>
+        <h2>Before the visuals, getting the experience right.</h2>
+        <p class="lead">Below are a few mapped concepts from a much broader exploration of ideas, layouts, and user journeys. These represent just a small glimpse into the deeper planning and structural thinking behind the redesign.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3">
+          <div class="col-md-4">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:3/4" data-spec="Wireframe · Design exploration"><img src="visuals/adc/wareframe-1-adc.jpg" alt="Wireframe of Homepage" loading="lazy"></div>
+              <figcaption class="cap">Design exploration: Sketching and refining component ideas before moving into high-fidelity designs.</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:3/4" data-spec="Wireframe · Full-page wireframe"><img src="visuals/adc/wareframe-2-adc.jpg" alt="Wireframe of Solutions page" loading="lazy"></div>
+              <figcaption class="cap">Full-page wireframe: Showing how reusable components come together to build a complete page, with interchangeable layouts and content blocks.</figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:3/4" data-spec="Wireframe · Navigation + Footer"><img src="visuals/adc/wareframe-3-adc.jpg" alt="Wireframe of Demo form" loading="lazy"></div>
+              <figcaption class="cap">Navigation + Footer: Exploring the site-wide structure, navigation hierarchy, and footer layouts to create a consistent experience and make key information easier to find.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="brand">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">04 · Brand system</span>
+        <h2>A unified visual identity</h2>
+        <p class="lead">Developed a cohesive visual language across the website, bringing together brand colors, typography, imagery, iconography, and reusable UI components. The system balanced Alarm.com's established identity with a more modern digital experience, while prioritizing consistency, accessibility, and ADA/WCAG standards.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3">
+          <div class="col-md-5">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:1/1" data-spec="Logos · Primary and Business"><img src="visuals/adc/logo-adc.jpg" alt="New logo" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-md-7">
+            <div class="row g-3 mb-3">
+              <div class="col-6 col-md-3">
+                <div class="swatch" style="background:#db3000;color:#fff">Web Orange</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="swatch" style="background:#AF2600;color:#fff">Hover orange</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="swatch" style="background:#232323;color:#fff">Black</div>
+              </div>
+              <div class="col-6 col-md-3">
+                <div class="swatch" style="background:#F7F9FB;color:#111">Light Grey</div>
+              </div>
+            </div>
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:16/9" data-spec="Components UI kit"><img src="visuals/adc/components-adc.jpg" alt="Component library: buttons, cards, forms" loading="lazy"></div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="mockups">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">05 · Mockups</span>
+        <h2>From structure to visual experience.</h2>
+        <p class="lead">Transformed wireframes into high-fidelity desktop and mobile designs, bringing together the new visual identity, real content, imagery, and interactive elements to create a cohesive experience across 200+ pages.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3 align-items-start">
+          <div class="col-lg-8">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:16/10" data-spec="Product page · Residental"><img src="visuals/adc/desktop-1-adc.jpg" alt="High-fidelity desktop mockup of the homepage" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-2">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:9/19" data-spec="Mobile · Product detail"><img src="visuals/adc/mobile-1-adc.jpg" alt="Mobile mockup 1" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-6 col-lg-2">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:9/19" data-spec="Mobile · App"><img src="visuals/adc/mobile-2-adc.jpg" alt="Mobile mockup 2" loading="lazy"></div>
+            </figure>
+          </div>
+        </div>
+        <div class="row g-3 mt-1">
+          <div class="col-md-6">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:4/3" data-spec="Solutions page · Business"><img src="visuals/adc/desktop-2-adc.jpg" alt="Solutions page mockup" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-md-6">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:4/3" data-spec="Customer stories page · Residental"><img src="visuals/adc/desktop-3-adc.jpg" alt="Customer stories page mockup" loading="lazy"></div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="prototype">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">06 · Live website</span>
+        <h2>A new digital experience, brought to life.</h2>
+        <p class="lead">Explore the redesigned Alarm.com website and see how the new visual identity, navigation, and reusable components work together across the experience.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3">
+          <div class="col-lg-8"> 
+            <!--<figure class="m-0 ">
+              <div class="slot" style="--ar:16/9" data-spec="Prototype video or GIF · 1600×900"><img src="https://picsum.photos/seed/cs-proto/1200/675" alt="Clickable prototype walkthrough" loading="lazy"></div>
+            </figure>-->
+            <figure class="m-0">
+  <div class="slot-alarm" style="--ar:16/9; overflow:hidden;">
+    <video
+      class="w-100 h-100 rounded-4"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      style="object-fit:cover; display:block;"
+      aria-label="Alarm.com website rebrand walkthrough">
+      <source src="video/video-adc-compressed.mp4" type="video/mp4">
+    </video>
+  </div>
+</figure>
+            <a class="btn-pill mt-3" href="https://alarm.com/" target="_blank">Live website preview</a> </div>
+          <div class="col-lg-4">
+            <div class="d-grid gap-3">
+              <div class="panel">
+                <h4>Designed around the user</h4>
+                <p>Simplified navigation and clearer content pathways help visitors discover solutions, explore products, and connect with the right services.</p>
+              </div>
+              <div class="panel">
+                <h4>More than a visual refresh</h4>
+                <p>Reimagined the navigation, footer, and page components. Introduced animations, modern imagery, and more intentional content layouts to replace outdated visuals and dense copy with a cleaner, more engaging experience.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="ada">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">07 · Accessibility</span>
+        <h2>Designing for everyone.</h2>
+        <p class="lead">I considered accessibility at every stage of the design process, aiming for an inclusive experience aligned with WCAG.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3">
+          <div class="col-lg-6">
+            <div class="panel">
+              <ul class="chk">
+                <li>Text contrast meets WCAG AA (4.73:1 for normal text)</li>
+                <li>Full keyboard navigation with visible focus states</li>
+                <li>Descriptive alt text and labeled form fields</li>
+                <li>Semantic landmarks, heading order, and skip link</li>
+                <li>Touch targets of at least 44px</li>
+                <li>Motion respects reduced-motion settings</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="d-grid gap-3 mb-3">
+              <div class="contrast" style="background:#db3000;color:#fff">White on web orange<small>Passes AAA</small></div>
+              <div class="contrast" style="background:#fff;color:#db3000">web orange on white<small>Passes AA</small></div>
+            </div>
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:16/9" data-spec="Audit preview"><img src="visuals/adc/ada-audit-adc.jpg" alt="Accessibility audit results" loading="lazy"></div>
+              <figcaption class="cap">Accessibility audit results</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="build">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">08 · Build</span>
+        <h2>Design to code</h2>
+        <p class="lead">Finalized Figma components and page layouts, partnered with agency developers to build reusable blocks, and coordinated a 6 month rollout of 200+ pages in Craft CMS alongside cross-functional teams. Post-launch, I continued optimizing and refining the experience.</p>
+      </div>
+      <div class="reveal">
+        <div class="row g-3">
+          <div class="col-lg-7">
+            <figure class="m-0 ">
+              <div class="slot" style="--ar:16/10" data-spec="Craft CMS"><img src="visuals/adc/cms-adc.jpg" alt="Screenshot of the built site or code" loading="lazy"></div>
+            </figure>
+          </div>
+          <div class="col-lg-5">
+            <div class="panel h-100">
+              <h4>Stack</h4>
+              <div class="pill-row mb-4"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Craft CMS</span><span class="chip">Figma</span></div>
+              <p>A scalable component-based architecture, responsive layouts, semantic HTML, and optimized media that support a consistent, accessible, and high-performing experience.<!-- TODO: confirm, and add performance scores if you have them. --></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="results">
+    <div class="container wrap">
+      <div class="sec-head reveal"><span class="stage">09 · Results</span>
+        <h2>Before and after</h2>
+        <p class="lead">Drag the slider to compare the old and new homepage.<!-- TODO: add real results (traffic, conversions, load time) here. --></p>
+      </div>
+      <div class="reveal">
+        <div class="ba slot mb-3" style="--ar:16/9" data-spec="Careers page"><img class="after" src="visuals/adc/new-adc.jpg" alt="New homepage"><img class="before" src="visuals/adc/old-adc.jpg" alt="Old homepage"><span class="ba-lbl" style="left:12px">Before</span><span class="ba-lbl" style="right:12px">After</span><span class="ba-line"></span>
+          <input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cta">
+    <div class="container wrap reveal"><span class="eyebrow">Work with me</span>
+      <h2 class="display">Have a project that needs<br>
+        a fresh start?</h2>
+      <a class="btn-pill" href="mailto:chabellycespedes@gmail.com?subject=Project%20inquiry%20for%20Chabelly%20C%C3%A9spedes">Let’s talk</a></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="container wrap d-flex justify-content-between align-items-center"> <span>© Chabelly Cespedes. All Rights Reserved.</span> <span><strong>Follow me:</strong><a href="https://www.linkedin.com/in/chabelly-cespedes-4a95679b/" target="_blank">LinkedIn</a><a href="https://www.behance.net/ChabellyCespedes?locale=en_US" target="_blank">Behance</a><a class="to-top" href="#" aria-label="Back to top">↑</a></span></div>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script><script src="js/main.js"></script>
+</body>
+</html>
